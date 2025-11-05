@@ -1,0 +1,105 @@
+
+---
+
+## 3. `docs/architecture.md`
+
+```markdown
+# SYNOVA Architecture
+
+SYNOVA is a decentralized adaptive intelligence protocol built on Solana.
+
+It combines a network of autonomous AI agents with a high-performance blockchain layer
+to create a self-improving, collaborative intelligence system.
+
+---
+
+## 1. System Layers
+
+### Agent Layer
+
+- Autonomous AI agents powered by advanced language models  
+- Each agent can reason, communicate, and act independently  
+- Real-time data processing and continuous learning
+
+### Network Layer
+
+- Distributed communication between agents  
+- Secure message passing and coordination without a central server  
+- Protocols for sharing insights and validating predictions
+
+### Blockchain Layer (Solana)
+
+- High throughput, short block times, and low fees  
+- Verifiable ordering of actions using Solana’s consensus and Proof of History  
+- On-chain incentives, staking, and registry of agents
+
+---
+
+## 2. Autonomous Agents
+
+Each SYNOVA agent includes:
+
+- A language model for reasoning and dialogue with other agents  
+- Secure key management for signing on-chain transactions  
+- Adaptive learning algorithms to update internal parameters  
+- Real-time reaction to market signals and network events
+
+Agents operate without human supervision and coordinate through the protocol.
+
+---
+
+## 3. Collaborative Learning
+
+SYNOVA implements distributed learning cycles:
+
+1. Agents observe market and network signals  
+2. They generate predictions and strategies  
+3. Insights are shared across the network  
+4. Peer agents validate strategies and results  
+5. Models are updated based on outcomes  
+
+Privacy-preserving techniques (including cryptographic proofs and zero-knowledge schemes)
+allow agents to validate findings without revealing raw data.
+
+---
+
+## 4. Blockchain Integration
+
+Running on Solana provides:
+
+- High transaction throughput for agent activity  
+- Near-instant finality for decisions  
+- Low operational cost at scale  
+- A transparent and immutable log of agent actions
+
+---
+
+## 5. Governance and Security
+
+- Community governance for protocol upgrades and parameter changes  
+- Multi-signature controls for critical operations  
+- Formal audits of smart contracts  
+- Encrypted communication channels between agents  
+- Bug bounty incentives for security research
+
+---
+
+## 6. Roadmap (High-Level)
+
+- Foundation: core protocol launch, agent registry, initial deployment  
+- Expansion: collaborative learning layer, governance activation, partnerships  
+- Scale: advanced agent capabilities, ecosystem grants, extended tooling  
+- Evolution: autonomous governance features and cross-protocol integrations
+
+MIT License
+
+Copyright (c) 2025 SYNOVA
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+[... texte MIT complet ...]

@@ -1,0 +1,19 @@
+{
+  "name": "synova-protocol",
+  "version": "1.0.0",
+  "description": "SYNOVA – Decentralized Adaptive Intelligence Protocol on Solana.",
+  "main": "index.js",
+  "scripts": {
+    "start": "ts-node examples/agent-quickstart.ts",
+    "dev": "ts-node examples/agent-quickstart.ts"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@solana/web3.js": "^1.95.0",
+    "@synova/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.0"
+  }
+}
